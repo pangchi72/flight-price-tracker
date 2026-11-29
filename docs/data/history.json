@@ -169,6 +169,13 @@
      "airline": "Thai AirAsia",
      "dep": "01-18 02:35",
      "count": 5
+    },
+    {
+     "t": "2026-11-29T15:19+08:00",
+     "min": 3993,
+     "airline": "Thai AirAsia",
+     "dep": "01-18 02:35",
+     "count": 5
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -212,7 +219,7 @@
      "stops": 0
     },
     {
-     "price": 7529,
+     "price": 7549,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -545,7 +552,7 @@
    }
   }
  },
- "updated": "2026-11-29T03:57+08:00",
+ "updated": "2026-11-29T15:19+08:00",
  "status": {
   "channels": {
    "serpapi": true,
