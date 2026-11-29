@@ -176,6 +176,13 @@
      "airline": "Thai AirAsia",
      "dep": "01-18 02:35",
      "count": 5
+    },
+    {
+     "t": "2026-11-30T04:27+08:00",
+     "min": 4079,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 5
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -203,14 +210,6 @@
    "last_error": "2026-11-27T16:20+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
-     "price": 3993,
-     "airline": "Thai AirAsia",
-     "flight_no": "FD234",
-     "dep": "01-18 02:35",
-     "arr": "01-18 07:00",
-     "stops": 0
-    },
-    {
      "price": 4079,
      "airline": "Thai Lion Air",
      "flight_no": "SL392",
@@ -219,7 +218,15 @@
      "stops": 0
     },
     {
-     "price": 7549,
+     "price": 4181,
+     "airline": "Thai AirAsia",
+     "flight_no": "FD234",
+     "dep": "01-18 02:35",
+     "arr": "01-18 07:00",
+     "stops": 0
+    },
+    {
+     "price": 7920,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -244,13 +251,13 @@
     }
    ],
    "insights": {
-    "fetched_at": "2026-11-29T03:57+08:00",
+    "fetched_at": "2026-11-30T04:27+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
      4300
     ],
-    "lowest_price": 3993,
+    "lowest_price": 4078,
     "price_history": [
      {
       "t": "2026-09-17T01:00+08:00",
@@ -542,17 +549,21 @@
      },
      {
       "t": "2026-11-28T01:00+08:00",
-      "price": 3967
+      "price": 3992
      },
      {
       "t": "2026-11-29T01:00+08:00",
       "price": 3993
+     },
+     {
+      "t": "2026-11-30T01:00+08:00",
+      "price": 4078
      }
     ]
    }
   }
  },
- "updated": "2026-11-29T15:19+08:00",
+ "updated": "2026-11-30T04:27+08:00",
  "status": {
   "channels": {
    "serpapi": true,
