@@ -211,6 +211,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 5
+    },
+    {
+     "t": "2026-12-04T15:51+08:00",
+     "min": 3584,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 6
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -238,7 +245,7 @@
    "last_error": "2026-11-27T16:20+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
-     "price": 3586,
+     "price": 3584,
      "airline": "Thai Lion Air",
      "flight_no": "SL392",
      "dep": "01-18 02:45",
@@ -246,7 +253,7 @@
      "stops": 0
     },
     {
-     "price": 4173,
+     "price": 4171,
      "airline": "Thai AirAsia",
      "flight_no": "FD234",
      "dep": "01-18 02:35",
@@ -254,7 +261,15 @@
      "stops": 0
     },
     {
-     "price": 7874,
+     "price": 9548,
+     "airline": "AirAsia",
+     "flight_no": "AK893 AK170",
+     "dep": "01-18 18:40",
+     "arr": "01-19 07:30",
+     "stops": 1
+    },
+    {
+     "price": 9967,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -262,30 +277,30 @@
      "stops": 1
     },
     {
-     "price": 43458,
-     "airline": "Bangkok Airways / EVA Air",
-     "flight_no": "PG451 PG805 BR850",
-     "dep": "01-18 08:50",
-     "arr": "01-18 21:05",
-     "stops": 2
-    },
-    {
-     "price": 43714,
+     "price": 41296,
      "airline": "Bangkok Airways / Cathay Pacific",
      "flight_no": "PG451 PG805 CX448",
      "dep": "01-18 08:50",
      "arr": "01-18 23:15",
      "stops": 2
+    },
+    {
+     "price": 43434,
+     "airline": "Bangkok Airways / EVA Air",
+     "flight_no": "PG451 PG805 BR850",
+     "dep": "01-18 08:50",
+     "arr": "01-18 21:05",
+     "stops": 2
     }
    ],
    "insights": {
-    "fetched_at": "2026-12-03T15:06+08:00",
+    "fetched_at": "2026-12-04T15:51+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
      4700
     ],
-    "lowest_price": 3586,
+    "lowest_price": 3584,
     "price_history": [
      {
       "t": "2026-09-17T01:00+08:00",
@@ -513,7 +528,7 @@
      },
      {
       "t": "2026-11-12T01:00+08:00",
-      "price": 4668
+      "price": 4702
      },
      {
       "t": "2026-11-13T01:00+08:00",
@@ -597,13 +612,17 @@
      },
      {
       "t": "2026-12-03T01:00+08:00",
-      "price": 3586
+      "price": 3581
+     },
+     {
+      "t": "2026-12-04T01:00+08:00",
+      "price": 3584
      }
     ]
    }
   }
  },
- "updated": "2026-12-03T15:05+08:00",
+ "updated": "2026-12-04T15:51+08:00",
  "status": {
   "channels": {
    "serpapi": true,
