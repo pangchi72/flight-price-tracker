@@ -246,6 +246,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 6
+    },
+    {
+     "t": "2026-12-07T04:25+08:00",
+     "min": 3593,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 6
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -322,13 +329,13 @@
     }
    ],
    "insights": {
-    "fetched_at": "2026-12-06T04:25+08:00",
+    "fetched_at": "2026-12-07T04:25+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
      4700
     ],
-    "lowest_price": 3595,
+    "lowest_price": 3593,
     "price_history": [
      {
       "t": "2026-09-17T01:00+08:00",
@@ -652,13 +659,17 @@
      },
      {
       "t": "2026-12-06T01:00+08:00",
-      "price": 3595
+      "price": 3594
+     },
+     {
+      "t": "2026-12-07T01:00+08:00",
+      "price": 3593
      }
     ]
    }
   }
  },
- "updated": "2026-12-06T15:25+08:00",
+ "updated": "2026-12-07T04:25+08:00",
  "status": {
   "channels": {
    "serpapi": true,
