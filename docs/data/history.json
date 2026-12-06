@@ -239,6 +239,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 6
+    },
+    {
+     "t": "2026-12-06T15:25+08:00",
+     "min": 3593,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 6
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -266,7 +273,7 @@
    "last_error": "2026-11-27T16:20+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
-     "price": 3595,
+     "price": 3593,
      "airline": "Thai Lion Air",
      "flight_no": "SL392",
      "dep": "01-18 02:45",
@@ -274,7 +281,7 @@
      "stops": 0
     },
     {
-     "price": 4183,
+     "price": 4182,
      "airline": "Thai AirAsia",
      "flight_no": "FD234",
      "dep": "01-18 02:35",
@@ -282,7 +289,7 @@
      "stops": 0
     },
     {
-     "price": 8698,
+     "price": 8724,
      "airline": "AirAsia",
      "flight_no": "AK893 AK170",
      "dep": "01-18 18:40",
@@ -290,7 +297,7 @@
      "stops": 1
     },
     {
-     "price": 9118,
+     "price": 9144,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -298,19 +305,19 @@
      "stops": 1
     },
     {
-     "price": 41416,
-     "airline": "Bangkok Airways / Cathay Pacific",
-     "flight_no": "PG451 PG805 CX448",
-     "dep": "01-18 08:50",
-     "arr": "01-18 23:15",
-     "stops": 2
-    },
-    {
-     "price": 43561,
+     "price": 43542,
      "airline": "Bangkok Airways / EVA Air",
      "flight_no": "PG451 PG805 BR850",
      "dep": "01-18 08:50",
      "arr": "01-18 21:05",
+     "stops": 2
+    },
+    {
+     "price": 43799,
+     "airline": "Bangkok Airways / Cathay Pacific",
+     "flight_no": "PG451 PG805 CX448",
+     "dep": "01-18 08:50",
+     "arr": "01-18 23:15",
      "stops": 2
     }
    ],
@@ -651,7 +658,7 @@
    }
   }
  },
- "updated": "2026-12-06T04:25+08:00",
+ "updated": "2026-12-06T15:25+08:00",
  "status": {
   "channels": {
    "serpapi": true,
