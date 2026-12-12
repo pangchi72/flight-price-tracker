@@ -295,6 +295,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 6
+    },
+    {
+     "t": "2026-12-12T13:48+08:00",
+     "min": 3209,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 6
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -318,11 +325,11 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 1,
+   "error_streak": 0,
    "last_error": "2026-12-11T17:11+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
-     "price": 3215,
+     "price": 3209,
      "airline": "Thai Lion Air",
      "flight_no": "SL392",
      "dep": "01-18 02:45",
@@ -330,7 +337,7 @@
      "stops": 0
     },
     {
-     "price": 3938,
+     "price": 4258,
      "airline": "Thai AirAsia",
      "flight_no": "FD234",
      "dep": "01-18 02:35",
@@ -338,7 +345,7 @@
      "stops": 0
     },
     {
-     "price": 7849,
+     "price": 8741,
      "airline": "AirAsia",
      "flight_no": "AK893 AK170",
      "dep": "01-18 18:40",
@@ -346,7 +353,7 @@
      "stops": 1
     },
     {
-     "price": 8186,
+     "price": 9162,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -354,7 +361,7 @@
      "stops": 1
     },
     {
-     "price": 43672,
+     "price": 43595,
      "airline": "Bangkok Airways / EVA Air",
      "flight_no": "PG451 PG805 BR850",
      "dep": "01-18 08:50",
@@ -362,7 +369,7 @@
      "stops": 2
     },
     {
-     "price": 43930,
+     "price": 43852,
      "airline": "Bangkok Airways / Cathay Pacific",
      "flight_no": "PG451 PG805 CX448",
      "dep": "01-18 08:50",
@@ -371,13 +378,13 @@
     }
    ],
    "insights": {
-    "fetched_at": "2026-12-10T04:47+08:00",
+    "fetched_at": "2026-12-12T13:48+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
      4700
     ],
-    "lowest_price": 3216,
+    "lowest_price": 3209,
     "price_history": [
      {
       "t": "2026-09-17T01:00+08:00",
@@ -633,7 +640,7 @@
      },
      {
       "t": "2026-11-19T01:00+08:00",
-      "price": 4074
+      "price": 4084
      },
      {
       "t": "2026-11-20T01:00+08:00",
@@ -713,17 +720,25 @@
      },
      {
       "t": "2026-12-09T01:00+08:00",
-      "price": 3600
+      "price": 3210
      },
      {
       "t": "2026-12-10T01:00+08:00",
-      "price": 3216
+      "price": 3215
+     },
+     {
+      "t": "2026-12-11T01:00+08:00",
+      "price": 3204
+     },
+     {
+      "t": "2026-12-12T01:00+08:00",
+      "price": 3209
      }
     ]
    }
   }
  },
- "updated": "2026-12-11T17:11+08:00",
+ "updated": "2026-12-12T13:48+08:00",
  "status": {
   "channels": {
    "serpapi": true,
