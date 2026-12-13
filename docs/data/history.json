@@ -309,6 +309,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 6
+    },
+    {
+     "t": "2026-12-13T21:20+08:00",
+     "min": 3209,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 6
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -352,7 +359,7 @@
      "stops": 0
     },
     {
-     "price": 8719,
+     "price": 8736,
      "airline": "AirAsia",
      "flight_no": "AK893 AK170",
      "dep": "01-18 18:40",
@@ -360,7 +367,7 @@
      "stops": 1
     },
     {
-     "price": 9139,
+     "price": 9157,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -749,7 +756,7 @@
    }
   }
  },
- "updated": "2026-12-13T06:01+08:00",
+ "updated": "2026-12-13T21:20+08:00",
  "status": {
   "channels": {
    "serpapi": true,
