@@ -360,8 +360,8 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 2,
-   "last_error": "2026-12-17T07:59+08:00 RuntimeError: 沒有抓到任何航班",
+   "error_streak": 3,
+   "last_error": "2026-12-17T13:45+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
      "price": 3184,
@@ -781,7 +781,7 @@
    }
   }
  },
- "updated": "2026-12-17T07:59+08:00",
+ "updated": "2026-12-17T13:45+08:00",
  "status": {
   "channels": {
    "serpapi": true,
