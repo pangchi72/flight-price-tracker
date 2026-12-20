@@ -386,6 +386,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 4
+    },
+    {
+     "t": "2026-12-20T20:04+08:00",
+     "min": 3985,
+     "airline": "Thai AirAsia",
+     "dep": "01-18 02:35",
+     "count": 4
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -413,19 +420,19 @@
    "last_error": "2026-12-19T05:54+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
-     "price": 3574,
-     "airline": "Thai Lion Air",
-     "flight_no": "SL392",
-     "dep": "01-18 02:45",
-     "arr": "01-18 07:15",
-     "stops": 0
-    },
-    {
      "price": 3985,
      "airline": "Thai AirAsia",
      "flight_no": "FD234",
      "dep": "01-18 02:35",
      "arr": "01-18 07:00",
+     "stops": 0
+    },
+    {
+     "price": 4057,
+     "airline": "Thai Lion Air",
+     "flight_no": "SL392",
+     "dep": "01-18 02:45",
+     "arr": "01-18 07:15",
      "stops": 0
     },
     {
@@ -834,7 +841,7 @@
    }
   }
  },
- "updated": "2026-12-20T12:53+08:00",
+ "updated": "2026-12-20T20:04+08:00",
  "status": {
   "channels": {
    "serpapi": true,
