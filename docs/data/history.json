@@ -442,6 +442,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 4
+    },
+    {
+     "t": "2026-12-24T13:57+08:00",
+     "min": 3785,
+     "airline": "Thai AirAsia",
+     "dep": "01-18 02:35",
+     "count": 4
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -465,19 +472,11 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 2,
+   "error_streak": 0,
    "last_error": "2026-12-24T06:52+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
-     "price": 3587,
-     "airline": "Thai Lion Air",
-     "flight_no": "SL392",
-     "dep": "01-18 02:45",
-     "arr": "01-18 07:15",
-     "stops": 0
-    },
-    {
-     "price": 3776,
+     "price": 3785,
      "airline": "Thai AirAsia",
      "flight_no": "FD234",
      "dep": "01-18 02:35",
@@ -485,7 +484,15 @@
      "stops": 0
     },
     {
-     "price": 7862,
+     "price": 4082,
+     "airline": "Thai Lion Air",
+     "flight_no": "SL392",
+     "dep": "01-18 02:45",
+     "arr": "01-18 07:15",
+     "stops": 0
+    },
+    {
+     "price": 7885,
      "airline": "AirAsia",
      "flight_no": "AK883 AK170",
      "dep": "01-18 13:40",
@@ -493,7 +500,7 @@
      "stops": 1
     },
     {
-     "price": 8240,
+     "price": 8264,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -502,13 +509,13 @@
     }
    ],
    "insights": {
-    "fetched_at": "2026-12-23T06:59+08:00",
+    "fetched_at": "2026-12-24T13:58+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
-     5700
+     5800
     ],
-    "lowest_price": 3202,
+    "lowest_price": 3785,
     "price_history": [
      {
       "t": "2026-09-17T01:00+08:00",
@@ -816,7 +823,7 @@
      },
      {
       "t": "2026-12-02T01:00+08:00",
-      "price": 3586
+      "price": 3583
      },
      {
       "t": "2026-12-03T01:00+08:00",
@@ -900,13 +907,17 @@
      },
      {
       "t": "2026-12-23T01:00+08:00",
-      "price": 3202
+      "price": 3204
+     },
+     {
+      "t": "2026-12-24T01:00+08:00",
+      "price": 3785
      }
     ]
    }
   }
  },
- "updated": "2026-12-24T06:52+08:00",
+ "updated": "2026-12-24T13:57+08:00",
  "status": {
   "channels": {
    "serpapi": true,
