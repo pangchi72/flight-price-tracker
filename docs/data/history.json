@@ -456,6 +456,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 4
+    },
+    {
+     "t": "2026-12-26T06:48+08:00",
+     "min": 3594,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 4
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -479,7 +486,7 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 2,
+   "error_streak": 0,
    "last_error": "2026-12-25T21:38+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
@@ -499,7 +506,7 @@
      "stops": 0
     },
     {
-     "price": 8270,
+     "price": 8265,
      "airline": "AirAsia",
      "flight_no": "AK883 AK170",
      "dep": "01-18 13:40",
@@ -507,7 +514,7 @@
      "stops": 1
     },
     {
-     "price": 8648,
+     "price": 8643,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
@@ -516,7 +523,7 @@
     }
    ],
    "insights": {
-    "fetched_at": "2026-12-25T06:49+08:00",
+    "fetched_at": "2026-12-26T06:48+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
@@ -918,17 +925,21 @@
      },
      {
       "t": "2026-12-24T01:00+08:00",
-      "price": 3198
+      "price": 3587
      },
      {
       "t": "2026-12-25T01:00+08:00",
+      "price": 3594
+     },
+     {
+      "t": "2026-12-26T01:00+08:00",
       "price": 3594
      }
     ]
    }
   }
  },
- "updated": "2026-12-25T21:38+08:00",
+ "updated": "2026-12-26T06:48+08:00",
  "status": {
   "channels": {
    "serpapi": true,
