@@ -470,6 +470,13 @@
      "airline": "Thai Lion Air",
      "dep": "01-18 02:45",
      "count": 4
+    },
+    {
+     "t": "2026-12-27T13:37+08:00",
+     "min": 3594,
+     "airline": "Thai Lion Air",
+     "dep": "01-18 02:45",
+     "count": 6
     }
    ],
    "name": "曼谷廊曼 → 高雄 1/18",
@@ -493,7 +500,7 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 2,
+   "error_streak": 0,
    "last_error": "2026-12-27T05:44+08:00 RuntimeError: 沒有抓到任何航班",
    "latest": [
     {
@@ -513,7 +520,7 @@
      "stops": 0
     },
     {
-     "price": 8265,
+     "price": 8293,
      "airline": "AirAsia",
      "flight_no": "AK883 AK170",
      "dep": "01-18 13:40",
@@ -521,16 +528,32 @@
      "stops": 1
     },
     {
-     "price": 8643,
+     "price": 8670,
      "airline": "AirAsia",
      "flight_no": "AK897 AK170",
      "dep": "01-18 21:30",
      "arr": "01-19 07:30",
      "stops": 1
+    },
+    {
+     "price": 43445,
+     "airline": "Bangkok Airways / Cathay Pacific",
+     "flight_no": "PG451 PG805 CX448",
+     "dep": "01-18 08:50",
+     "arr": "01-18 23:15",
+     "stops": 2
+    },
+    {
+     "price": 43563,
+     "airline": "Bangkok Airways / EVA Air",
+     "flight_no": "PG451 PG805 BR850",
+     "dep": "01-18 08:50",
+     "arr": "01-18 21:05",
+     "stops": 2
     }
    ],
    "insights": {
-    "fetched_at": "2026-12-26T06:48+08:00",
+    "fetched_at": "2026-12-27T13:37+08:00",
     "price_level": "typical",
     "typical_price_range": [
      1700,
@@ -916,7 +939,7 @@
      },
      {
       "t": "2026-12-20T01:00+08:00",
-      "price": 3573
+      "price": 3571
      },
      {
       "t": "2026-12-21T01:00+08:00",
@@ -941,12 +964,16 @@
      {
       "t": "2026-12-26T01:00+08:00",
       "price": 3594
+     },
+     {
+      "t": "2026-12-27T01:00+08:00",
+      "price": 3594
      }
     ]
    }
   }
  },
- "updated": "2026-12-27T05:44+08:00",
+ "updated": "2026-12-27T13:37+08:00",
  "status": {
   "channels": {
    "serpapi": true,
