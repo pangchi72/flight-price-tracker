@@ -1,5 +1,14 @@
 [
  {
+  "t": "2026-12-28T14:15+08:00",
+  "kind": "error",
+  "title": "連續 3 次抓不到資料",
+  "message": "曼谷廊曼 → 高雄 1/18\n2026-12-28T14:15+08:00 PageFetchError: Google Flights answered with error 13 instead of flights.",
+  "price": null,
+  "route_id": "dmk-khh-20270118",
+  "route_name": "曼谷廊曼 → 高雄 1/18"
+ },
+ {
   "t": "2026-12-25T06:49+08:00",
   "kind": "drop",
   "title": "曼谷廊曼 → 高雄 1/18｜降價 NT$3,594",
