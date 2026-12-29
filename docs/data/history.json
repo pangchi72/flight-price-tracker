@@ -500,8 +500,8 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 6,
-   "last_error": "2026-12-29T22:56+08:00 PageFetchError: Google Flights answered with error 13 instead of flights.",
+   "error_streak": 7,
+   "last_error": "2026-12-30T07:31+08:00 ChallengeError: Google Flights asked for a bot check instead of showing results. Page title: 'Verifying...'.",
    "latest": [
     {
      "price": 3594,
@@ -973,7 +973,7 @@
    }
   }
  },
- "updated": "2026-12-29T22:56+08:00",
+ "updated": "2026-12-30T07:31+08:00",
  "status": {
   "channels": {
    "serpapi": true,
