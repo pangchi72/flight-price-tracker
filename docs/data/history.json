@@ -507,8 +507,8 @@
    "target_price": null,
    "google_url": "https://www.google.com/travel/flights?q=Flights%20from%20DMK%20to%20KHH%20on%202027-01-18%20one%20way",
    "active": true,
-   "error_streak": 0,
-   "last_error": "2027-01-02T03:46+08:00 PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).",
+   "error_streak": 1,
+   "last_error": "2027-01-02T21:35+08:00 PageFormatError: The page's flight data has an unknown layout: list of 2 (list, list).",
    "latest": [
     {
      "price": 2821,
@@ -988,7 +988,7 @@
    }
   }
  },
- "updated": "2027-01-02T14:00+08:00",
+ "updated": "2027-01-02T21:35+08:00",
  "status": {
   "channels": {
    "serpapi": true,
